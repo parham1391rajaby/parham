@@ -1,0 +1,134 @@
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.titlebar {
+  margin: 0;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style-type: none;
+  box-shadow: 3px 2px 6px #000000;
+  background: linear-gradient(to left,#ff0000,#00f2ff);
+  font-size: 23px;
+}
+.titlebar li a {
+  font-size: 1.5em;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #000000;
+}
+.my-navbar {
+  margin: 0;
+  height: 100vh;
+  position: fixed;
+  height: 100vh;
+  display: FLEX;
+  padding: 0;
+  flex-direction: column;
+  width: 120PX;
+  display: flex;
+  justify-content: center;
+  align-items: left;
+  list-style-type: none;
+  box-shadow: 0 0 3px #1f1f1f;
+  background: linear-gradient(to left,#ffaa00,#d400ff);
+  font-size: 22px;
+}
+.my-navbar li a {
+  display: block;
+  padding: 10px 0px 10px 10px;
+  text-decoration: none;
+  color: #1f1f1f;
+  font-size: 1.35em;
+  box-shadow: 0 1px 1px #000000;
+}
+
+main {
+  margin-left: 120px;
+  margin-top: 60px;
+  background: linear-gradient(to left,#000000,#000000);
+  padding: 10px;
+  box-shadow: 7px 2px 3px #000000;
+}
+
+.my-card {
+  padding: 20px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 9px #1f1f1f;
+  background: linear-gradient(to left,#00ffea,#15ff00);
+  font-size: 20px;
+}
+
+.profile {
+  display: flex;
+  box-shadow: 0 0 15px #ffb700;
+}
+
+.profile-avatar {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 0 0 #00ffea;
+}
+
+.profile-avatar img {
+  border-radius: 50%;
+  width: 40%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+.profile-avatar ul {
+  margin: 0;
+  padding: 5px;
+  list-style-type: none;
+}
+
+.profile-avatar ul li {
+  font-size: 1.2em;
+  padding: 10px 10px;
+  font-weight: bold;
+}
+
+.profile-insight {
+  width: 60%;
+  display: flex;
+  align-items: center;
+}
+
+.profile-insight ul {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  padding: 0;
+  list-style-type: none;
+}
+
+.profile-insight ul li {
+  text-align: center;
+  padding: 10px;
+}
+
+.gallery {
+  padding: 10px 0px;
+  text-align: center;
+  background: linear-gradient(to left,#000000,#000000);
+  box-shadow: 0 0 6px #ffffff;
+}
+
+.gallery img {
+  margin: 5px;
+  border-radius: 20px;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  width: 22%;
+  box-shadow: 5px 5px 5px #ffffff;
+}
